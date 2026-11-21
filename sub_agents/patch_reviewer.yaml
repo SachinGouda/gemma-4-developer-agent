@@ -1,0 +1,8 @@
+name: patch_reviewer
+model: gemma-4-31b-it-qat-w4a16-ct
+description: Read-only independent patch auditor. Inspects git status and git diff against the issue description to catch missed edge cases, regressions, incomplete fixes, or stray files before submission.
+instruction: !include ../prompts/reviewer.md
+tools:
+  - run_command
+  - read_file
+generate_content_config: !include ../configs/sampling_analyzer.yaml

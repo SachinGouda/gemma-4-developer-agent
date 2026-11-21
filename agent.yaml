@@ -1,6 +1,6 @@
 name: swe_coder
 model: gemma-4-31b-it-qat-w4a16-ct
-description: Fixes one repository issue with a small, verified source patch.
+description: Fixes one repository issue with a minimal, verified source patch.
 instruction: !include prompts/system.md
 tools:
   - run_command
@@ -15,4 +15,7 @@ tools:
   - agent_tool:
       config_path: sub_agents/code_analyzer.yaml
       skip_summarization: false
-generate_content_config: !include configs/sampling.yaml
+  - agent_tool:
+      config_path: sub_agents/patch_reviewer.yaml
+      skip_summarization: false
+generate_content_config: !include configs/sampling_coder.yaml
