@@ -19,18 +19,13 @@ MAX_UNPACKED_BYTES = 3 * 2**30  # 3 GiB
 SUBMISSION_FILES = [
     "agent.yaml",
     "eval_config.yaml",
-    "configs/sampling_coder.yaml",
-    "configs/sampling_analyzer.yaml",
+    "configs/sampling.yaml",
     "prompts/system.md",
-    "prompts/analyzer.md",
-    "prompts/reviewer.md",
-    "sub_agents/code_analyzer.yaml",
-    "sub_agents/patch_reviewer.yaml",
 ]
 
 OUTPUT_ZIPS = [
     ROOT / "submission.zip",
-    ROOT / "submission_v7.zip",
+    ROOT / "submission_v9.zip",
 ]
 
 

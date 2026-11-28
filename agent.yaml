@@ -1,6 +1,6 @@
-name: swe_coder
+name: swe_agent
 model: gemma-4-31b-it-qat-w4a16-ct
-description: Fixes one repository issue with a minimal, verified source patch.
+description: Autonomous software engineer that locates, reproduces, fixes, verifies, and audits repository issues.
 instruction: !include prompts/system.md
 tools:
   - run_command
@@ -12,10 +12,4 @@ tools:
   - get_code_neighbors
   - search_similar_code
   - get_code_subgraph
-  - agent_tool:
-      config_path: sub_agents/code_analyzer.yaml
-      skip_summarization: false
-  - agent_tool:
-      config_path: sub_agents/patch_reviewer.yaml
-      skip_summarization: false
-generate_content_config: !include configs/sampling_coder.yaml
+generate_content_config: !include configs/sampling.yaml
