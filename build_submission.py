@@ -25,7 +25,7 @@ SUBMISSION_FILES = [
 
 OUTPUT_ZIPS = [
     ROOT / "submission.zip",
-    ROOT / "submission_v9.zip",
+    ROOT / "submission_v10.zip",
 ]
 
 
