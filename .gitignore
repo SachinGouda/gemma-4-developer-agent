@@ -1,9 +1,12 @@
 .env
 .venv/
+.vscode/
 __pycache__/
 *.pyc
+*.zip
+adapters/
 competition_data/
 wheelhouse/
 notebooks/
-submission.zip
 submission_output/
+tasks.jsonl
